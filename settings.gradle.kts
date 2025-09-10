@@ -1,1 +1,1 @@
-rootProject.name = "avrora-server"
+rootProject.name = "deka-server"

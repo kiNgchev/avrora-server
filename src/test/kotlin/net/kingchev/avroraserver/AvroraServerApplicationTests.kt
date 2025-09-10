@@ -1,10 +1,10 @@
-package net.kingchev.avroraserver
+package net.kingchev.dekaserver
 
 import org.junit.jupiter.api.Test
 import org.springframework.boot.test.context.SpringBootTest
 
 @SpringBootTest
-class AvroraServerApplicationTests {
+class DekaServerApplicationTests {
 
 	@Test
 	fun contextLoads() {
