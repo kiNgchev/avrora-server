@@ -1,1 +1,1 @@
-rootProject.name = "deka-server"
+rootProject.name = "wavedot-server"

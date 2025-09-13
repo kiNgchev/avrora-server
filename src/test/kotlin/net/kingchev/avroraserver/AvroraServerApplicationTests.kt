@@ -1,10 +1,10 @@
-package net.kingchev.dekaserver
+package spave.wavedotserver
 
 import org.junit.jupiter.api.Test
 import org.springframework.boot.test.context.SpringBootTest
 
 @SpringBootTest
-class DekaServerApplicationTests {
+class WavedotServerApplicationTests {
 
 	@Test
 	fun contextLoads() {
