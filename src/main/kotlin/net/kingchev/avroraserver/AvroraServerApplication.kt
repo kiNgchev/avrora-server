@@ -1,11 +1,11 @@
-package net.kingchev.dekaserver
+package space.wavedotserver
 
 import org.springframework.boot.autoconfigure.SpringBootApplication
 import org.springframework.boot.runApplication
 
 @SpringBootApplication
-class DekaServerApplication
+class WavedotServerApplication
 
 fun main(args: Array<String>) {
-	runApplication<DekaServerApplication>(*args)
+	runApplication<WavedotServerApplication>(*args)
 }
